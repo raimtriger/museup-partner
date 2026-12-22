@@ -37,16 +37,17 @@ a{color:inherit}
 a:focus-visible{outline:3px solid #CCCDBA;outline-offset:-3px}
 @media(min-width:900px){
  .wrap{display:grid;grid-template-columns:minmax(400px,42%) 1fr}
- .side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;background:#D11C1E;padding:clamp(28px,4vw,64px);overflow:auto}
+ .side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;background:#D11C1E;padding:clamp(20px,min(4vw,6vh),64px);overflow:auto;scrollbar-width:none}
+ .side::-webkit-scrollbar{display:none}
  .side img{width:min(100%,360px)}
- .side h1{margin-top:auto;font-weight:400;font-size:clamp(44px,4.9vw,84px);line-height:1;color:#CCCDBA}
+ .side h1{margin-top:auto;font-weight:400;font-size:clamp(32px,min(4.9vw,8.6vh),84px);padding-top:3vh;line-height:1;color:#CCCDBA}
  .side h1 span{display:block;font-family:Script,cursive;font-size:1.9em;line-height:1;color:#0E0B0B;margin:-.02em 0 .3em;white-space:nowrap}
- .side p{font-size:19px;line-height:1.4;margin:36px 0 26px;max-width:26em}
+ .side p{font-size:19px;line-height:1.4;margin:min(36px,3vh) 0 min(26px,3vh);max-width:26em}
  .acts{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:auto}
  .side .btn{min-height:56px}
  .side .main{background:#0E0B0B}
  .side .pdf{border:1px solid #F2ECDD}
- .side .tg{font-size:17px;margin-top:24px}
+ .side .tg{font-size:17px;margin-top:min(24px,2.5vh)}
  .side .btn:hover{background:#F2ECDD;color:#0E0B0B}
  .bar{display:none}
  .deck{padding:40px 24px;display:flex;flex-direction:column;gap:28px;align-items:center}
