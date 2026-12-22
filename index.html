@@ -32,7 +32,8 @@ a{color:inherit}
 .deck{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0E0B0B;padding-bottom:env(safe-area-inset-bottom)}
 .btn{display:flex;align-items:center;justify-content:center;min-height:60px;padding:0 22px;font-size:17px;text-decoration:none;white-space:nowrap}
-.bar .main{flex:1}
+.bar .btn{flex:1;padding:0 8px}
+.pdfm{display:block;padding:26px 0;text-align:center;font-size:17px}
 .main{background:#D11C1E;color:#F2ECDD}
 a:focus-visible{outline:3px solid #CCCDBA;outline-offset:-3px}
 @media(min-width:900px){
@@ -49,7 +50,7 @@ a:focus-visible{outline:3px solid #CCCDBA;outline-offset:-3px}
  .side .pdf{border:1px solid #F2ECDD}
  .side .tg{font-size:17px;margin-top:min(24px,2.5vh)}
  .side .btn:hover{background:#F2ECDD;color:#0E0B0B}
- .bar{display:none}
+ .bar,.pdfm{display:none}
  .deck{padding:40px 24px;display:flex;flex-direction:column;gap:28px;align-items:center}
  .slide{width:min(100%,500px)}
 }
@@ -83,8 +84,9 @@ a:focus-visible{outline:3px solid #CCCDBA;outline-offset:-3px}
 <div class="slide"><img src="slides/16.webp" alt="Продлить без нового вступительного взноса" width="1080" height="1920" loading="lazy"></div>
 <div class="slide"><img src="slides/17.webp" alt="Условия после первого года, рекламный взнос 70 000 ₽" width="1080" height="1920" loading="lazy"></div>
 <div class="slide"><img src="slides/18.webp" alt="Контакты МЬЮЗАП" width="1080" height="1920" loading="lazy"><a class="hot" href="https://t.me/raimtriger" aria-label="raimtriger" style="left:35.9%;top:52.9%;width:55.9%;height:5.5%"></a><a class="hot" href="https://t.me/me4ward" aria-label="me4ward" style="left:35.9%;top:60.9%;width:55.9%;height:5.5%"></a><a class="hot" href="mailto:museupshow@yandex.ru" aria-label="museupshow@yandex.ru" style="left:35.9%;top:68.9%;width:55.9%;height:5.5%"></a><a class="hot" href="https://t.me/museupshow" aria-label="museupshow" style="left:35.9%;top:74.3%;width:55.9%;height:5.5%"></a><a class="hot" href="https://museupshow.ru/" aria-label="museupshow.ru" style="left:35.9%;top:79.8%;width:55.9%;height:5.5%"></a></div>
+<a class="pdfm" href="museup-partner-2027.pdf" download="МЬЮЗАП_для_партнёров_2027.pdf">Скачать презентацию в PDF</a>
 </main>
 </div>
-<nav class="bar" aria-label="Действия"><a class="btn main" href="https://forms.yandex.ru/u/6a3170691f1eb534e61187b5">Заполнить анкету</a><a class="btn" href="museup-partner-2027.pdf" download="МЬЮЗАП_для_партнёров_2027.pdf">Скачать PDF</a></nav>
+<nav class="bar" aria-label="Действия"><a class="btn main" href="https://forms.yandex.ru/u/6a3170691f1eb534e61187b5">Заполнить анкету</a><a class="btn tgb" href="https://t.me/raimtriger">Написать в Telegram</a></nav>
 </body>
 </html>
